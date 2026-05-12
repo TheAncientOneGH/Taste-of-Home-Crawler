@@ -1,0 +1,8 @@
+{
+  "ignore_links": [
+    "order.tasteofhome.com",
+    "/recalls/",
+    "/my-account/",
+    "/authorize"
+  ]
+}
